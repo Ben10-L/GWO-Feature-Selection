@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-dark.png">
+    <img src="docs/assets/logo-light.png" alt="Grey Wolf Optimizer logo" width="140">
+  </picture>
+</p>
+
 # Grey Wolf Optimizer for Feature Selection
 
 **A reproducible machine learning experiment comparing KNN and SVM before and after Grey Wolf Optimizer (GWO) feature selection.**
